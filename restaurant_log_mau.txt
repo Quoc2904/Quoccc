@@ -1,0 +1,86 @@
+
+Số đầu bếp: 3 | Số món ăn: 12
+
+===== DANH SÁCH MÓN ĂN (12 món, theo thứ tự hàng đợi FIFO) =====
+Mã   | Tên món                 | Thời gian chế biến (s)
+-----+-------------------------+-----------------------
+M01  | Bún chả                 | 5
+M02  | Rau muống xào tỏi       | 3
+M03  | Chè hạt sen             | 3
+M04  | Bánh xèo                | 5
+M05  | Chả cá Lã Vọng          | 4
+M06  | Phở bò                  | 3
+M07  | Xôi xéo                 | 5
+M08  | Nem rán                 | 5
+M09  | Canh chua cá            | 5
+M10  | Gỏi cuốn                | 2
+M11  | Bò lúc lắc              | 2
+M12  | Đậu phụ sốt cà chua     | 4
+
+===== BẮT ĐẦU CHẾ BIẾN =====
+[06:30:12.019] Đầu bếp 1 đang nấu món Bún chả trong 5 giây...
+[06:30:12.019] Đầu bếp 2 đang nấu món Rau muống xào tỏi trong 3 giây...
+[06:30:12.019] Đầu bếp 3 đang nấu món Chè hạt sen trong 3 giây...
+[06:30:15.019] Đầu bếp 3 đã hoàn thành món Chè hạt sen!
+[06:30:15.019] Đầu bếp 3 đang nấu món Bánh xèo trong 5 giây...
+[06:30:15.019] Đầu bếp 2 đã hoàn thành món Rau muống xào tỏi!
+[06:30:15.019] Đầu bếp 2 đang nấu món Chả cá Lã Vọng trong 4 giây...
+[06:30:17.019] Đầu bếp 1 đã hoàn thành món Bún chả!
+[06:30:17.019] Đầu bếp 1 đang nấu món Phở bò trong 3 giây...
+[06:30:19.019] Đầu bếp 2 đã hoàn thành món Chả cá Lã Vọng!
+[06:30:19.020] Đầu bếp 2 đang nấu món Xôi xéo trong 5 giây...
+[06:30:20.019] Đầu bếp 1 đã hoàn thành món Phở bò!
+[06:30:20.019] Đầu bếp 1 đang nấu món Nem rán trong 5 giây...
+[06:30:20.020] Đầu bếp 3 đã hoàn thành món Bánh xèo!
+[06:30:20.020] Đầu bếp 3 đang nấu món Canh chua cá trong 5 giây...
+[06:30:24.020] Đầu bếp 2 đã hoàn thành món Xôi xéo!
+[06:30:24.020] Đầu bếp 2 đang nấu món Gỏi cuốn trong 2 giây...
+[06:30:25.020] Đầu bếp 3 đã hoàn thành món Canh chua cá!
+[06:30:25.020] Đầu bếp 3 đang nấu món Bò lúc lắc trong 2 giây...
+[06:30:25.020] Đầu bếp 1 đã hoàn thành món Nem rán!
+[06:30:25.020] Đầu bếp 1 đang nấu món Đậu phụ sốt cà chua trong 4 giây...
+[06:30:26.020] Đầu bếp 2 đã hoàn thành món Gỏi cuốn!
+[06:30:26.020] Đầu bếp 2: hàng đợi đã hết món, kết thúc ca làm việc.
+[06:30:27.020] Đầu bếp 3 đã hoàn thành món Bò lúc lắc!
+[06:30:27.020] Đầu bếp 3: hàng đợi đã hết món, kết thúc ca làm việc.
+[06:30:29.020] Đầu bếp 1 đã hoàn thành món Đậu phụ sốt cà chua!
+[06:30:29.020] Đầu bếp 1: hàng đợi đã hết món, kết thúc ca làm việc.
+
+Tất cả các món ăn đã được chế biến xong!
+
+===== NHẬT KÝ CHẾ BIẾN TỪNG MÓN =====
+Mã   | Tên món               | Đầu bếp   | Bắt đầu      | Kết thúc     | Thực tế (s)
+-----+-----------------------+-----------+--------------+--------------+------------
+M01  | Bún chả               | Đầu bếp 1 | 06:30:12.019 | 06:30:17.019 | 5.000
+M02  | Rau muống xào tỏi     | Đầu bếp 2 | 06:30:12.019 | 06:30:15.019 | 3.000
+M03  | Chè hạt sen           | Đầu bếp 3 | 06:30:12.019 | 06:30:15.019 | 3.000
+M04  | Bánh xèo              | Đầu bếp 3 | 06:30:15.019 | 06:30:20.020 | 5.000
+M05  | Chả cá Lã Vọng        | Đầu bếp 2 | 06:30:15.019 | 06:30:19.019 | 4.000
+M06  | Phở bò                | Đầu bếp 1 | 06:30:17.019 | 06:30:20.019 | 3.000
+M07  | Xôi xéo               | Đầu bếp 2 | 06:30:19.020 | 06:30:24.020 | 5.000
+M08  | Nem rán               | Đầu bếp 1 | 06:30:20.019 | 06:30:25.020 | 5.000
+M09  | Canh chua cá          | Đầu bếp 3 | 06:30:20.020 | 06:30:25.020 | 5.000
+M10  | Gỏi cuốn              | Đầu bếp 2 | 06:30:24.020 | 06:30:26.020 | 2.000
+M11  | Bò lúc lắc            | Đầu bếp 3 | 06:30:25.020 | 06:30:27.020 | 2.000
+M12  | Đậu phụ sốt cà chua   | Đầu bếp 1 | 06:30:25.020 | 06:30:29.020 | 4.000
+
+===== BẢNG THỐNG KÊ THEO ĐẦU BẾP =====
+Đầu bếp     | Số món      | Tổng thời gian chế biến (s)
+------------+-------------+----------------------------
+Đầu bếp 1   | 4           | 17.001
+Đầu bếp 2   | 4           | 14.001
+Đầu bếp 3   | 4           | 15.001
+
+----- Danh sách món đã hoàn thành của từng đầu bếp -----
+Đầu bếp 1 (4 món): Bún chả, Phở bò, Nem rán, Đậu phụ sốt cà chua
+Đầu bếp 2 (4 món): Rau muống xào tỏi, Chả cá Lã Vọng, Xôi xéo, Gỏi cuốn
+Đầu bếp 3 (4 món): Chè hạt sen, Bánh xèo, Canh chua cá, Bò lúc lắc
+
+----- Đánh giá hiệu quả song song -----
+Tổng thời gian nếu nấu tuần tự (1 đầu bếp): 46.00 giây
+Thời gian thực tế của chương trình        : 17.00 giây
+Tăng tốc (speedup)                        : 2.71x
+
+----- Kiểm tra tính đúng đắn -----
+Số món: 12 | Tổng món các đầu bếp đã nấu: 12 | Bộ đếm chung: 12
+Kết quả: ĐÚNG - mỗi món được chế biến đúng 1 lần, không sót, không trùng.
